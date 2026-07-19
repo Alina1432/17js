@@ -1,0 +1,55 @@
+body {
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.block {
+    padding: 20px;
+}
+
+.block h1 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+#gallery {
+    column-count: 4;
+    column-gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.card {
+    margin-bottom: 15px;
+    break-inside: avoid;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: block;
+}
+
+#load_more {
+    background-color: #2f73d9;
+    color: white;
+    border: none;
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 20px auto;
+    display: block;
+}
+
+#load_more:hover {
+    background-color: #1e5bb8;
+}
